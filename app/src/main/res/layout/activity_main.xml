@@ -19,6 +19,7 @@
 
     <!-- Кнопка КОПИРОВАТЬ -->
     <Button
+        android:backgroundTint="@color/grey"
         android:id="@+id/buttonCopy"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -29,6 +30,7 @@
 
     <!-- Кнопка ЗАКРЫТЬ -->
     <Button
+        android:backgroundTint="@color/grey"
         android:id="@+id/buttonClose"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
