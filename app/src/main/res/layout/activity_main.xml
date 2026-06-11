@@ -6,7 +6,6 @@
     android:layout_height="match_parent"
     android:padding="16dp">
 
-    <!-- Поле ВВОДА -->
     <EditText
         android:id="@+id/editTextInput"
         android:layout_width="0dp"
@@ -17,16 +16,10 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- Кнопка КОПИРОВАТЬ -->
-
-    <!-- Кнопка ЗАКРЫТЬ -->
-
-    <!-- Поле ВЫВОДА (нередактируемое) -->
-
-    <Button
+     <Button
         android:id="@+id/buttonCopy"
         android:layout_width="133dp"
-        android:layout_height="46dp"
+        android:layout_height="48dp"
         android:layout_marginStart="120dp"
         android:layout_marginTop="28dp"
         android:backgroundTint="@color/grey"
@@ -37,7 +30,7 @@
     <Button
         android:id="@+id/buttonClose"
         android:layout_width="133dp"
-        android:layout_height="46dp"
+        android:layout_height="48dp"
         android:text="Закрыть"
         android:layout_marginTop="28dp"
         android:backgroundTint="@color/grey"
